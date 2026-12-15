@@ -68,7 +68,7 @@ Open **Pause → Run statistics** to compare ten-round splits, accuracy, downs, 
 Nightfall includes custom zombie sounds, skin variants, weapon textures and animated camos. No extra resource packs are needed.
 
 1. Install [Fabric Loader](https://fabricmc.net/use/installer/) for **Minecraft Java 1.21.4** using Java 21.
-2. Download [Fabric API for 1.21.4](https://modrinth.com/mod/fabric-api/version/p96k10UR). Build Nightfall from this repository using the instructions below.
+2. Download [Fabric API for 1.21.4](https://modrinth.com/mod/fabric-api/version/p96k10UR). Download current build from releases, or build Nightfall from this repository using the instructions below.
 3. Place the Fabric API JAR and `Nightfall-2.2.1+1.21.4.jar` in your Minecraft profile's `mods` folder. Remove older Nightfall JARs first.
 4. Launch Fabric, select **New game**, choose a map and mode, then press **Start game**. The map loads automatically. Use **Minecraft menu** to play a regular world.
 
